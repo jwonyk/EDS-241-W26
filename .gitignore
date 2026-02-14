@@ -3,6 +3,15 @@
 .Rhistory
 .Rapp.history
 
+# ignore any folder named `data/` within folders named `week*` (* acts as a wildcard)
+/week*/data/
+
+# Ignore temp file
+.DS_Store
+
+# Data files
+data/
+
 # Session Data files
 .RData
 .RDataTmp
